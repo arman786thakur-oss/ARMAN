@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    background-image: url("b158825b403e97a91f9704e8091d5ef3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+    position: relative;
+    display: inline-block;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    padding: 10px;
+    font-weight: 100;
+    transition: all ease 0.5s;
+    font-size: 18px;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    width: 180px;
+    font-weight: 100;
+    letter-spacing: .5px;
+}
+
+.navbar:hover .dropdown {
+    display: block;
+}
+
+.navbar a:hover {
+    color: blue;
+}
+
+.name-sec {
+    margin: 200px 100px 0px 100px;
+    color: white;
+}
+
+.first-name {
+    font-size: 70px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin: 0;
+    line-height: 1;
+}
+
+.last-name {
+
+    font-size: 80px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 1;
+}
+
+.post {
+    font-size: 30px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 1;
+}
+.bttn-sec{
+    margin: 50px 50px 100px 100px;
+}
+button{
+font-size: 18px;
+font-weight: 400;
+padding: 8px 28px;
+border: 2px solid white;
+border-radius: 25px;
+}
